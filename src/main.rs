@@ -553,9 +553,9 @@ fn main() {
             window = game_ctx.config.create_window();
             let font_path = assets.join("Fonts").join("PistonBlack-Regular.ttf");
             glyphs = window.load_font(&font_path)
-                .expect("No se pudo cargar la fuente despuÃ©s de recrear ventana");
+                .expect("No se pudo cargar la fuente despues de recrear ventana");
             game_ctx.need_window_recreate = false;
-            println!("ðŸ”„ Ventana recreada con nueva configuraciÃ³n");
+            
             
             // El audio continÃºa funcionando sin interrupciones
         }

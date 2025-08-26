@@ -16,7 +16,7 @@ Un juego de raycasting 3D desarrollado en Rust usando la librería Piston
 
 ## Video Demostración
 
-[![Raycasting Game Demo](https://img.youtube.com/vi/VIDEO_ID_AQUI/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID_AQUI)
+[![Raycasting Game Demo](https://i9.ytimg.com/vi/NotdGQq2Zjc/mqdefault.jpg?sqp=CLTEt8UG-oaymwEmCMACELQB8quKqQMa8AEB-AH-BIAC4AOKAgwIABABGEIgOih_MA8=&rs=AOn4CLBeRRAabcWppK-i11267UQVVImp3A)](https://youtu.be/NotdGQq2Zjc)
 
 
 
