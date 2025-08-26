@@ -1,0 +1,20 @@
+[package]
+name = "proyecto_raycasting"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+piston_window = "0.121.0"  
+piston = "0.53.0"   
+rodio = { version = "0.17", features = ["vorbis", "wav", "flac"] }
+find_folder = "0.3.0"
+image = "0.24.7"
+
+[profile.dev]
+opt-level = 1  # Más optimización incluso en desarrollo
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
+panic = "abort"
